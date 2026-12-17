@@ -1,4 +1,4 @@
-<img src="assets/header.png" alt="Maryam Hoseini — computational biology, multi-omics, machine learning" width="100%">
+<img src="header.png" alt="Maryam Hoseini — computational biology, multi-omics, machine learning" width="100%">
 
 ### Hi, I'm Maryam 🌸
 
