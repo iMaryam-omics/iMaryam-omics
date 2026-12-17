@@ -12,9 +12,10 @@ I work where the wet lab meets code. After years in molecular diagnostics, I now
 
 | | Project | In one line |
 |---|---|---|
+| 🫀 | [**Why is the fat around some arteries inflamed?**](https://github.com/iMaryam-omics/perivascular-fat-inflammation) | Same 5 patients, two arteries: the fat around the atherosclerosis-prone aorta shows inflammation, macrophage and antibody signals in every patient. |
 | ☀️ | [**Does sun-exposed skin age differently?**](https://github.com/iMaryam-omics/sun-exposed-skin-ecm) | Same 470 donors, two skin sites: dermal ECM genes rise in sun-exposed skin, and the gap widens with age. |
 | 🧬 | [**When can we trust an ageing clock?**](https://github.com/iMaryam-omics/ageing-clock-disagreement) | Six epigenetic clocks, two cohorts: disagreement between clocks flags whose age estimate to trust less. |
-| 🫀 | [**Is plaque epigenetically older?**](https://github.com/iMaryam-omics/atherosclerosis-epigenetic-age) | Atherosclerotic artery tissue is ~5.6 years older by the Horvath clock than healthy tissue from the same donors. |
+| 🧪 | [**Is plaque epigenetically older?**](https://github.com/iMaryam-omics/atherosclerosis-epigenetic-age) | Atherosclerotic artery tissue is ~5.6 years older by the Horvath clock than healthy tissue from the same donors. |
 | 🧠 | [**How does AI advice change clinical decisions?**](https://github.com/iMaryam-omics/brain-viewer-interaction-logger) | A logging prototype that measures automation bias and calibrated trust. |
 
 ---
